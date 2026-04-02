@@ -2,7 +2,9 @@
 Doc Fusion is an automated multi-document summarization tool that processes PDFs and LaTeX files using AI models. It enables efficient information extraction and querying from large text sources. Powered by Google AI Gemini API, Pandoc, and Milvus vector database.
 
 ## Preview
-![image](https://github.com/user-attachments/assets/88d6c658-9bbd-4c1e-a814-bd88971d2317)
+<img width="1599" height="825" alt="image" src="https://github.com/user-attachments/assets/26984c9a-5134-48e0-b0e5-44527dbb4462" />
+
+
 
 ![image](https://github.com/user-attachments/assets/1dad0aee-d628-4103-be4b-033cf8eb780a)
 
