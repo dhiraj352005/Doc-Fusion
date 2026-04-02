@@ -6,11 +6,14 @@ Doc Fusion is an automated multi-document summarization tool that processes PDFs
 
 
 
-![image](https://github.com/user-attachments/assets/1dad0aee-d628-4103-be4b-033cf8eb780a)
+<img width="1600" height="812" alt="image" src="https://github.com/user-attachments/assets/7a6a1824-abd4-4e30-97c3-2a871dda713d" />
 
-![image](https://github.com/user-attachments/assets/84cb2564-2810-4dc2-b03e-fd8baa832e26)
 
-![image](https://github.com/user-attachments/assets/d22974c3-1e16-4ff1-ac86-7a7696d6b71e)
+<img width="1597" height="815" alt="image" src="https://github.com/user-attachments/assets/1781dcae-7d1f-48d3-a1b2-5d85791b8e88" />
+
+
+<img width="1583" height="805" alt="image" src="https://github.com/user-attachments/assets/92240024-5007-4f53-9514-92a7c2087e23" />
+
 
 
 
